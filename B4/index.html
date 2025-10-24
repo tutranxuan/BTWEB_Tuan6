@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cửa hàng Sách ABC - Khám phá thế giới tri thức</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <h1>Cửa hàng Sách ABC</h1>
+        
+        <nav>
+            <ul>
+                <li><a href="#gioithieu">Giới Thiệu</a></li>
+                <li><a href="#sach">Sách Nổi Bật</a></li>
+                <li><a href="#lienhe">Liên Hệ</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        
+        <section id="gioithieu">
+            <h2>Khám phá thế giới qua những trang sách!</h2>
+            <p>Chúng tôi cung cấp những đầu sách hay nhất thuộc nhiều thể loại, từ công nghệ đến văn học cổ điển.</p>
+        </section>
+
+        <section id="sach">
+            <h2>Sách Nổi Bật Tuần Này</h2>
+            
+
+                <div class="search-box">
+                    <input type="text" id="searchInput" placeholder="Tìm kiếm sách theo tên...">
+                    <button id="searchBtn">🔍 Tìm</button>
+                </div>
+            
+            <div class="product-list" id="product-list">
+
+            <article>
+                <h3>Lập Trình Web Cơ Bản</h3>
+                <div class="image-container">
+                <img src="https://sf-static.upanhlaylink.com/img/image_2025102415632d5eae56a847d35e94ffb5de6bc5.jpg" alt="Bìa sách Lập Trình Web Cơ Bản">
+                </div>
+                <p>Mô tả ngắn: Cuốn sách cung cấp kiến thức nền tảng vững chắc về HTML5, CSS3 và JavaScript. Lý tưởng cho người mới bắt đầu.</p>
+                <p>Giá: <span style="font-weight: bold;">125.000</span> VNĐ</p>
+            </article>
+
+            <article>
+                <h3>Trí Tuệ Nhân Tạo Ứng Dụng</h3>
+                <div class="image-container">
+                <img src="https://sf-static.upanhlaylink.com/img/image_2025102493683b321ffbef2e7b42e21ead7475c5.jpg" alt="Bìa sách Trí Tuệ Nhân Tạo">
+                </div>
+                <p>Mô tả ngắn: Khám phá các thuật toán Machine Learning từ cơ bản đến nâng cao và các case study ứng dụng thực tế.</p>
+                <p>Giá: <span style="font-weight: bold;">180.000</span> VNĐ</p>
+            </article>
+            
+            <article>
+                <h3>Tuyển Tập Văn Học Cổ Điển</h3>
+                <div class="image-container">
+                <img src="https://sf-static.upanhlaylink.com/img/image_202510240fa86a3007695cddc1d7680560fd3194.jpg" alt="Bìa sách Văn Học Cổ Điển">
+                </div>
+                <p>Mô tả ngắn: Tuyển tập những tác phẩm kinh điển vượt thời gian, là báu vật không thể thiếu trong tủ sách của mọi người.</p>
+                <p>Giá: <span style="font-weight: bold;">99.000</span> VNĐ</p>
+            </article>
+
+            </div>
+
+            <button id="addProductBtn" class="add-btn">➕ Thêm sản phẩm</button>
+    
+            <form id="addProductForm" class="hidden" style="padding: 20px; border: 1px solid #ccc; margin-top: 15px;">
+                <h3>Thêm Sách Mới</h3>
+                <div>
+                    <label for="newProductName">Tên sách:</label>
+                    <input type="text" id="newProductName" required>
+                </div>
+                <div>
+                    <label for="newProductDesc">Mô tả:</label>
+                    <textarea id="newProductDesc" required></textarea>
+                </div>
+                <div>
+                    <label for="newProductPrice">Giá (VNĐ):</label>
+                    <input type="number" id="newProductPrice" required>
+                </div>
+
+                <p id="errorMsg" style="color: red; text-align: center; font-weight: bold; margin-bottom: 15px;"></p>
+    
+                <div class="submit-container" style="display: flex; justify-content: center; gap: 15px;">
+                    <button type="submit">Thêm</button>
+                    <button type="button" id="cancelBtn" class="cancel-btn">Hủy</button> 
+                </div>
+            </form>
+            
+        </section>
+
+        <section id="lienhe">
+            <h2>Liên Hệ Với Chúng Tôi</h2>
+            
+            <form action="#" method="POST">
+                
+                <div>
+                    <label for="name">Tên của bạn:</label>
+                    <input type="text" id="name" name="name" required placeholder="Nhập tên của bạn">
+                </div>
+                
+                <div>
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required placeholder="example@domain.com">
+                </div>
+                
+                <div>
+                    <label for="message">Nội dung:</label>
+                    <textarea id="message" name="message" rows="4" required placeholder="Bạn muốn liên hệ về vấn đề gì?"></textarea>
+                </div>
+                
+                <div class="submit-container">
+                    <button type="submit">Gửi</button>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Cửa hàng Sách ABC. | Địa chỉ: 123 Đường Công Nghệ Web. | Điện thoại: 0123.456.789</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
